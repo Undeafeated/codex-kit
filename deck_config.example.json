@@ -1,0 +1,26 @@
+{
+  "templates": {
+    "sde": "sde_dvs.tmpl",
+    "sdevice": "sdevice_des.tmpl",
+    "par": "sdevice.par.tmpl"
+  },
+  "params": {
+    "t_EBL": 0.020,
+    "Al_EBL": 0.90,
+    "Mg_doping": 5e18,
+    "V_max": 8.0
+  },
+  "models": {
+    "Fermi": true,
+    "IncompleteIonization": false,
+    "BarrierTunneling": true,
+    "Thermodynamic": false,
+    "Avalanche": false,
+    "TrapTAT": false
+  },
+  "custom_blocks": {
+    "sdevice_physics_extra": "",
+    "sdevice_math_extra": ""
+  },
+  "swb_emit_doe": true
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+project_map.json
+opt_config.json
+deck_config.json
+history.jsonl
+next_candidates.json
+pareto_front.json
+generated/
+.env

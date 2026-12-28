@@ -1,0 +1,20 @@
+{
+  "project_path": "$STDB/my_project",
+  "queue": "local:default",
+  "max_concurrent_sdevice": 3,
+  "traditional_org": true,
+  "tool_mapping": {
+    "structure": "sde",
+    "electrical": "sdevice",
+    "optical": "svisual"
+  },
+  "electrode_mapping": {
+    "anode": "anode",
+    "cathode": "cathode"
+  },
+  "param_bounds": {
+    "t_EBL": [0.015, 0.035],
+    "Al_EBL": [0.80, 0.92]
+  },
+  "fixed_params": {}
+}

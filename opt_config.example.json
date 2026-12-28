@@ -1,0 +1,26 @@
+{
+  "goal": "示例：在给定电压/电流下最大化辐射指标并降低开启电压",
+  "seed": 42,
+  "exploration_ratio": 0.35,
+  "initial_samples": 4,
+  "parameters": {
+    "t_EBL": {
+      "low": 0.015,
+      "high": 0.035,
+      "type": "float"
+    },
+    "Al_EBL": {
+      "low": 0.80,
+      "high": 0.92,
+      "type": "float"
+    }
+  },
+  "objectives": {
+    "target_metric_1": "max",
+    "target_metric_2": "min"
+  },
+  "constraints": {
+    "max_failed_retries": 2
+  },
+  "advisor_note": "由 Codex CLI 动态更新此 JSON：可修改 low/high 边界、exploration_ratio 或 objectives。"
+}
